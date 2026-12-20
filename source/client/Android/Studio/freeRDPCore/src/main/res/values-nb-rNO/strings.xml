@@ -141,4 +141,6 @@
     <string name="debug_level">Feilsøkingsnivå</string>
     <string name="settings_debug">Avlusingsinnstillinger</string>
     <string name="preference_title_client_name">Klientnavn</string>
+    <string name="pref_title_system_shortcut_capture">Systembasert snarveisfangst (DeX / Android)</string>
+    <string name="pref_summary_system_shortcut_capture">Sender støttede systemsnarveier, som Alt+Tab og Windows-tasten, til den aktive eksterne økten på kompatible enheter.</string>
 </resources>

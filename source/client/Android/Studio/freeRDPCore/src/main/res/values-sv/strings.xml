@@ -192,6 +192,8 @@
     <string name="print_notif_print">Skriv ut</string>
     <string name="accessibility_keyboard_label">aFreeRDP-fysiskt tangentbord</string>
     <string name="accessibility_keyboard_description">Skickar kortkommandon från ett fysiskt tangentbord (t.ex. Windows-tangenten) till fjärrskrivbordet.</string>
-    <string name="pref_title_keyboard_accessibility">Kortkommandon från fysiskt tangentbord</string>
-    <string name="pref_summary_keyboard_accessibility">Skicka Windows-tangenten och systemkortkommandon till fjärrskrivbordet. Kräver tillgänglighetsbehörighet.</string>
+    <string name="pref_title_keyboard_accessibility">Kortkommandon via tillgänglighet</string>
+    <string name="pref_summary_keyboard_accessibility">Aktivera Androids tillgänglighetstjänst för bättre kompatibilitet med kortkommandon.</string>
+    <string name="pref_title_system_shortcut_capture">Inbyggd fångst av kortkommandon (DeX / Android)</string>
+    <string name="pref_summary_system_shortcut_capture">Skickar systemkortkommandon som stöds, till exempel Alt+Tab och Windows-tangenten, till den aktiva fjärrsessionen på kompatibla enheter.</string>
 </resources>

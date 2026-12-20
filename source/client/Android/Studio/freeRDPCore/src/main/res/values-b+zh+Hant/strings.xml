@@ -235,8 +235,10 @@
     <string name="print_notif_print">列印</string>
     <string name="accessibility_keyboard_label">實體鍵盤快捷鍵</string>
     <string name="accessibility_keyboard_description">將實體鍵盤快捷鍵（例如 Windows 鍵）傳送至遠端桌面。</string>
-    <string name="pref_title_keyboard_accessibility">實體鍵盤快捷鍵</string>
-    <string name="pref_summary_keyboard_accessibility">將 Windows 鍵與系統快捷鍵傳送至遠端桌面。需要無障礙權限。</string>
+    <string name="pref_title_system_shortcut_capture">原生系統快捷鍵攔截（DeX / Android）</string>
+    <string name="pref_summary_system_shortcut_capture">在相容裝置上，將支援的系統快捷鍵（如 Alt+Tab、Windows 鍵）傳送至目前取得焦點的遠端桌面。</string>
+    <string name="pref_title_keyboard_accessibility">透過無障礙攔截鍵盤快捷鍵</string>
+    <string name="pref_summary_keyboard_accessibility">啟用 Android 無障礙服務，以提高快捷鍵相容性。</string>
     <string name="screen_input_mode_touchpad">觸控板</string>
     <string name="screen_input_mode_touch">觸控</string>
     <string name="screen_input_touch_unavailable">觸控\n遠端未支援</string>

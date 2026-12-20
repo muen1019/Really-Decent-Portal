@@ -141,4 +141,6 @@
     <string name="settings_debug">Debug Settings</string>
     <string name="settings_cat_client">Client</string>
     <string name="preference_title_client_name">Identifiant</string>
+    <string name="pref_title_system_shortcut_capture">Capture native des raccourcis (DeX / Android)</string>
+    <string name="pref_summary_system_shortcut_capture">Envoie les raccourcis système pris en charge, comme Alt+Tab et la touche Windows, à la session distante active sur les appareils compatibles.</string>
 </resources>

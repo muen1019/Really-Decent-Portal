@@ -143,4 +143,6 @@
     <string name="debug_level">デバッグレベル</string>
     <string name="settings_debug">デバッグの設定</string>
     <string name="preference_title_client_name">クライアントの名前</string>
+    <string name="pref_title_system_shortcut_capture">システムショートカットのネイティブ捕捉（DeX / Android）</string>
+    <string name="pref_summary_system_shortcut_capture">対応デバイスで、Alt+Tab や Windows キーなどの対応するシステムショートカットを、フォーカス中のリモートセッションに送信します。</string>
 </resources>

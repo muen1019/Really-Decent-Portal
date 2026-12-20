@@ -353,8 +353,10 @@
     <string name="print_notif_print">Print</string>
     <string name="accessibility_keyboard_label">aFreeRDP Physical Keyboard</string>
     <string name="accessibility_keyboard_description">Sends physical keyboard shortcuts (e.g. Win key) to the remote desktop.</string>
-    <string name="pref_title_keyboard_accessibility">Physical Keyboard Shortcuts</string>
-    <string name="pref_summary_keyboard_accessibility">Send Win key and system shortcuts to the remote desktop. Requires accessibility permission.</string>
+    <string name="pref_title_system_shortcut_capture">Native shortcut capture (DeX / Android)</string>
+    <string name="pref_summary_system_shortcut_capture">Send supported system shortcuts, such as Alt+Tab and Win, to the focused remote session on compatible devices.</string>
+    <string name="pref_title_keyboard_accessibility">Keyboard shortcuts via accessibility</string>
+    <string name="pref_summary_keyboard_accessibility">Enable the Android accessibility service for additional shortcut compatibility.</string>
     <string name="screen_input_mode_touchpad">Touchpad</string>
     <string name="screen_input_mode_touch">Touch</string>
     <string name="screen_input_touch_unavailable">Touch\nUnavailable</string>

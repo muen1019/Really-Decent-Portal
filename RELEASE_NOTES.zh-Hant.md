@@ -2,6 +2,15 @@
 
 [English](RELEASE_NOTES.md)
 
+## 0.1.11
+
+- 新增 Samsung DeX 與相容 Android 裝置的原生系統快捷鍵攔截。在遠端桌面取得焦點時，可將支援的 Alt+Tab、Windows 鍵等快捷鍵轉送至 Windows，無須開啟無障礙服務。
+- Android 16 QPR2（API 36.1）以上使用官方鍵盤攔截 API，較舊的相容 Samsung 裝置使用 DeX API。遠端桌面失焦或斷線時會解除攔截。
+- 設定新增「原生系統快捷鍵攔截（DeX / Android）」，預設啟用。實際支援的快捷鍵取決於裝置與韌體。
+- 使用相同正式簽章的舊版可直接升級，保留已儲存的連線及設定。
+
+[下載 0.1.11](https://github.com/muen1019/Really-Decent-Portal/releases/tag/v0.1.11)
+
 ## 0.1.10
 
 - 在螢幕觸控板上慢滑時，游標移動更精準。快速滑動後抬手，游標會沿原方向繼續移動一小段並逐漸停下。再次觸碰螢幕即可立即停止。

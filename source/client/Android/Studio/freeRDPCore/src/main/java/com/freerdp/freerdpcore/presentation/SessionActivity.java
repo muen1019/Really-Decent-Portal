@@ -150,6 +150,7 @@ public class SessionActivity extends AppCompatActivity
 	private ClipboardManagerProxy mClipboardManager;
 	private SessionInputManager inputManager;
 	private SessionDialogs dialogs;
+	private final SystemShortcutCapture systemShortcutCapture = new SystemShortcutCapture(this);
 	private final SessionKeyboardController keyboardController =
 	    new SessionKeyboardController(new SessionKeyboardController.Owner() {
 		    @Override public void onKeyboardActiveChanged(boolean active)
@@ -159,9 +160,14 @@ public class SessionActivity extends AppCompatActivity
 				    // A second display/task can become the selected session before the old
 				    // Activity's pause callback. Retire its held streams before switching.
 				    SessionActivity previous = activeSession;
-				    if (previous != null && previous != SessionActivity.this &&
-				        previous.inputManager != null)
-					    previous.inputManager.setKeyboardInputActive(false);
+				    if (previous != null && previous != SessionActivity.this)
+				    {
+					    // The Samsung request belongs to the Activity component. Release
+					    // the old request before another session of that component takes over.
+					    previous.systemShortcutCapture.setEnabled(false);
+					    if (previous.inputManager != null)
+						    previous.inputManager.setKeyboardInputActive(false);
+				    }
 			    }
 			    if (inputManager != null)
 				    inputManager.setKeyboardInputActive(active);
@@ -169,6 +175,12 @@ public class SessionActivity extends AppCompatActivity
 				    activeSession = SessionActivity.this;
 			    else if (activeSession == SessionActivity.this)
 				    activeSession = null;
+		    }
+
+		    @Override public void setSystemShortcutCapture(boolean enabled)
+		    {
+			    systemShortcutCapture.setEnabled(enabled && activeSession == SessionActivity.this &&
+			        ApplicationSettingsActivity.isSystemShortcutCaptureEnabled(SessionActivity.this));
 		    }
 
 		    @Override public void detachKeyboardSession(boolean sendKeyUps)
@@ -789,7 +801,8 @@ public class SessionActivity extends AppCompatActivity
 
 		Bitmap surface = session.getSurface() != null ? session.getSurface().getBitmap() : null;
 		inputManager.attachSession(session.getInstance(), surface);
-		keyboardController.refresh();
+		inputManager.setKeyboardInputActive(activeSession == this);
+		keyboardController.onTransportReady();
 		inputManager.setScreenSize(screen_width, screen_height);
 		hideSystemBars();
 		View rootView = findViewById(R.id.session_root_view);

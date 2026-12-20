@@ -142,4 +142,6 @@
     <string name="settings_debug">Debug Settings</string>
     <string name="settings_cat_client">Cliente</string>
     <string name="preference_title_client_name">Identificador del cliente</string>
+    <string name="pref_title_system_shortcut_capture">Captura nativa de atajos (DeX / Android)</string>
+    <string name="pref_summary_system_shortcut_capture">Envía atajos del sistema compatibles, como Alt+Tab y la tecla Windows, a la sesión remota activa en dispositivos compatibles.</string>
 </resources>

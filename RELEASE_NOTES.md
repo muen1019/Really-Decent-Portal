@@ -2,6 +2,15 @@
 
 [繁體中文](RELEASE_NOTES.zh-Hant.md)
 
+## 0.1.11
+
+- Added native system shortcut capture for compatible Android devices and Samsung DeX. Supported shortcuts, such as Alt+Tab and the Windows key, can be sent to the focused remote desktop without enabling the accessibility service.
+- Uses Android's keyboard capture API on Android 16 QPR2 (API 36.1) and later, with the Samsung DeX API on compatible older devices. Capture is released when the remote session loses focus or disconnects.
+- Added the **Native shortcut capture (DeX / Android)** option in Settings, enabled by default. The supported shortcuts depend on the device and firmware.
+- Existing installations signed with the release key can update directly and retain saved connections and settings.
+
+[Download 0.1.11](https://github.com/muen1019/Really-Decent-Portal/releases/tag/v0.1.11)
+
 ## 0.1.10
 
 - On the screen trackpad, slow swipes move the pointer more precisely. A quick swipe carries the pointer briefly in the same direction after you lift your finger and gradually slows to a stop. Touch the screen again to stop it immediately.

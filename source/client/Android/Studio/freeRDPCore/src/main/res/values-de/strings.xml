@@ -141,4 +141,6 @@
     <string name="settings_debug">Debug Einstellungen</string>
     <string name="preference_title_client_name">Client Name</string>
     <string name="settings_cat_client">Client</string>
+    <string name="pref_title_system_shortcut_capture">Native Tastenkürzelerfassung (DeX / Android)</string>
+    <string name="pref_summary_system_shortcut_capture">Unterstützte Systemtastenkürzel wie Alt+Tab und die Windows-Taste werden auf kompatiblen Geräten an die aktive Remotesitzung gesendet.</string>
 </resources>

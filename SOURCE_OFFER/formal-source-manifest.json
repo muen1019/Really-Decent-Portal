@@ -1,11 +1,11 @@
 {
   "format": "really-decent-portal-source-manifest-v1",
   "package": "io.github.muen1019.reallydecentportal",
-  "version": "0.1.10",
-  "version_code": 11,
+  "version": "0.1.11",
+  "version_code": 12,
   "upstream_commit": "65bcca1913a28cbdd7eb913599f692bd2b707991",
-  "base_release_commit": "3403861feb54f7c2aba304386cb07d5a48f7d744",
-  "entry_count": 3238,
+  "base_release_commit": "2c198ff769190d0d298c60ecde9c05fadde4281c",
+  "entry_count": 3240,
   "entries": [
     {
       "path": ".clang-format",
@@ -207,8 +207,8 @@
     },
     {
       "path": "RDP_CHANGES.md",
-      "bytes": 15464,
-      "sha256": "8744b28e68dab49b75e96c83c1e7ab13eea4b37f0613cfc42c76c6e1e2b1ca7b",
+      "bytes": 15986,
+      "sha256": "2bd1091465322a8ac633ee2e2ec79d66d987d069f2fe6c37b8d279501011d08d",
       "mode": "100644"
     },
     {
@@ -2571,8 +2571,8 @@
     },
     {
       "path": "client/Android/Studio/aFreeRDP/build.gradle",
-      "bytes": 1624,
-      "sha256": "e04a4973fabaf2d9961cc496184ae8ced2ee8577674cb0a0136104d7c2a38282",
+      "bytes": 1790,
+      "sha256": "65de5baa637ff9d7c0586d9af1cbe5c548bbbc359868e3bdd49ee2424b525cff",
       "mode": "100644"
     },
     {
@@ -2614,13 +2614,13 @@
     {
       "path": "client/Android/Studio/aFreeRDP/src/deskquay/assets/deskquay/legal/APP_LEGAL_MANIFEST.json",
       "bytes": 19978,
-      "sha256": "eb9f041e03ff0ea60aaea269228fe8d199257e3c5707dfde644e9a0abc01085a",
+      "sha256": "3b32c39e3fe31548b1c895519b3bf4ee5042e9dd8dc498d075a497f1325a49a1",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/aFreeRDP/src/deskquay/assets/deskquay/legal/CURRENT_RUNTIME_LICENSE_MAP.json",
       "bytes": 2957431,
-      "sha256": "8b330b40e995aa51f4ee6303212ec35c254dd07b12cddd73bb9da55cc7940ed5",
+      "sha256": "6b199b6d6bbaf6c60dcc68d493abc75af575af47aee4047c3b3ec1d312be77fb",
       "mode": "100644"
     },
     {
@@ -2962,43 +2962,43 @@
     {
       "path": "client/Android/Studio/aFreeRDP/src/deskquay/assets/deskquay/legal/THIRD_PARTY_NOTICES.en.html",
       "bytes": 29096,
-      "sha256": "c0183607744acef4dc1e99d8612c53b369b5c532826f696d9f7cc53d75eda382",
+      "sha256": "d11bc3108612f5b862c9c2d7384c807c2a2964a5ac55b35d0645376a3ce4bd82",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/aFreeRDP/src/deskquay/assets/deskquay/legal/THIRD_PARTY_NOTICES.en.md",
       "bytes": 19512,
-      "sha256": "5ab371d8270337a8f629aaf0cbfeac7190793c6378030f6032b6e0ff31d4b0e4",
+      "sha256": "812102026198bc9eb73d096223aec05ccf344a006a0af335dc8e0347ed6bc416",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/aFreeRDP/src/deskquay/assets/deskquay/legal/THIRD_PARTY_NOTICES.html",
       "bytes": 29310,
-      "sha256": "8bbc13650f01ac7eb4d5cbb782754bd5a36f54c9be88b6d4132dc41f5d43db43",
+      "sha256": "113ac80352e7f936f6e655f9944ed134c45a1a4fe724c9674eb712aebe1d5e9d",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/aFreeRDP/src/deskquay/assets/deskquay/legal/THIRD_PARTY_NOTICES.md",
       "bytes": 22957,
-      "sha256": "830b808c8350bbc2d12e7f5e006f8d1b9277a5144172053275caf92aae903a4a",
+      "sha256": "01fa6d443230856761e717fa7cf7037f944a32f283dc742175190696681ea405",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/aFreeRDP/src/deskquay/assets/deskquay/legal/THIRD_PARTY_NOTICES.md.html",
       "bytes": 29310,
-      "sha256": "8bbc13650f01ac7eb4d5cbb782754bd5a36f54c9be88b6d4132dc41f5d43db43",
+      "sha256": "113ac80352e7f936f6e655f9944ed134c45a1a4fe724c9674eb712aebe1d5e9d",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/aFreeRDP/src/deskquay/assets/deskquay/legal/index-zh-Hant.html",
       "bytes": 4408,
-      "sha256": "5a666e9b39c502787e6204e456598df3fa6f7e20381f8599e35bd2f0fc988f52",
+      "sha256": "76648991822c42013eccf902f8105feac26fb71ac086140221f0a3e6fc11150d",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/aFreeRDP/src/deskquay/assets/deskquay/legal/index.html",
       "bytes": 4522,
-      "sha256": "adea317bef1558e76dff1f81c0f2d3b05615d6f797b1e00cc2d63332df714cbf",
+      "sha256": "4bdc8b566958d6525691af54d63eacaca0321123db3f9c706a8ecde7f12664fc",
       "mode": "100644"
     },
     {
@@ -3064,19 +3064,19 @@
     {
       "path": "client/Android/Studio/aFreeRDP/src/deskquay/assets/deskquay/source23/index-zh-Hant.html",
       "bytes": 1132,
-      "sha256": "093406e540632a31b768d78140cec89da904b9e21d41bc9358405e6e411c4300",
+      "sha256": "380abf2b5d161fd7841c1218bfd173dc7d99411f6f2e3e910c8e1ef6ba4fcdae",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/aFreeRDP/src/deskquay/assets/deskquay/source23/index.html",
       "bytes": 1177,
-      "sha256": "2ab6c5c28b631831a436301ca58569df00fa3bee0253b156a42e81ab3cf0bd9c",
+      "sha256": "c29ae597479e0db50d283e5c3591c66bcbcf5d7b3cd1657aa83e82a77eb847b6",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/aFreeRDP/src/deskquay/assets/deskquay/source23/provenance.json",
       "bytes": 609,
-      "sha256": "b103f995c1a0c8182cf0e0c984e93f284dfa35418c7650922bb6d4c0c4c09a46",
+      "sha256": "63760d70905004770545232c0cf6c270cfa0bb9b43bb54b4ae2a27b39c52337a",
       "mode": "100644"
     },
     {
@@ -3364,7 +3364,7 @@
     {
       "path": "client/Android/Studio/build.gradle",
       "bytes": 2091,
-      "sha256": "a50656cf7566e7a8a0217081a0bbc2759f174fadb50d1c11b6e538b3d1fa7dd4",
+      "sha256": "3a2f498bad5d99821db1d9041c230396a8557949cc64e6eccce96509808460c4",
       "mode": "100644"
     },
     {
@@ -3381,8 +3381,8 @@
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/AndroidManifest.xml",
-      "bytes": 6086,
-      "sha256": "f266296b40b98abe854c8baa74d4f473920fdc9305e123d63ad8683b42d93c2b",
+      "bytes": 6161,
+      "sha256": "664bec2c2914bc8296a95b1528410bad25aa42008a8bcb0489f0b6bada263ea4",
       "mode": "100644"
     },
     {
@@ -3585,8 +3585,8 @@
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/java/com/freerdp/freerdpcore/presentation/ApplicationSettingsActivity.java",
-      "bytes": 12066,
-      "sha256": "bd485cf374735eadda6f952743063fa158db8e54ed2dcb7c36afe4fcf5928897",
+      "bytes": 12351,
+      "sha256": "c6bc289728564057c0fba2d9ade9a48d7eafbabffa9e9afba91324be7e3a6729",
       "mode": "100644"
     },
     {
@@ -3693,8 +3693,8 @@
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/java/com/freerdp/freerdpcore/presentation/SessionActivity.java",
-      "bytes": 40222,
-      "sha256": "ba52d4f15179f939efe343505b729dc72ae992833dcdb3ef871f801409b1a793",
+      "bytes": 40895,
+      "sha256": "9f940203a72b77ed7e73599bf77f9a38eeb36403dd428eae8159d6f7579e3fd7",
       "mode": "100644"
     },
     {
@@ -3717,8 +3717,8 @@
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/java/com/freerdp/freerdpcore/presentation/SessionKeyboardController.java",
-      "bytes": 1423,
-      "sha256": "d6aa8e13ad05c68c3e2f8501910cd5946dcb0d672a47ab86df3095c29eac8f44",
+      "bytes": 1986,
+      "sha256": "09682a59c35ba95db61a527729c249692d30d53e790c0f623a97192d9bd70f72",
       "mode": "100644"
     },
     {
@@ -3743,6 +3743,12 @@
       "path": "client/Android/Studio/freeRDPCore/src/main/java/com/freerdp/freerdpcore/presentation/ShortcutsViewModel.java",
       "bytes": 1655,
       "sha256": "3d27a4d5907df83ea2f1c4625fec054d9797df3d6637a64b38a4d34a5e9eaa06",
+      "mode": "100644"
+    },
+    {
+      "path": "client/Android/Studio/freeRDPCore/src/main/java/com/freerdp/freerdpcore/presentation/SystemShortcutCapture.java",
+      "bytes": 3097,
+      "sha256": "1803f27680608ded1553cc166a872b42ca68aca1a6e8fa8a1dc89bc18d1313c5",
       "mode": "100644"
     },
     {
@@ -4209,8 +4215,8 @@
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/res/values-b+zh+Hant/strings.xml",
-      "bytes": 15414,
-      "sha256": "9af6e448ebaf78a81068a5f99edfe8d86a63f60cb10797a36735d9798914a1e6",
+      "bytes": 15711,
+      "sha256": "039e92791a3539ceadfdd6ef2e12127fcace80babcc5e79d51457955d8ec225c",
       "mode": "100644"
     },
     {
@@ -4227,32 +4233,32 @@
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/res/values-de/strings.xml",
-      "bytes": 8216,
-      "sha256": "8f8ee7d09c4a4b9acafdeb39eec74b9a113c3fc629c1f8bb8bc14874cc9c0ded",
+      "bytes": 8528,
+      "sha256": "f19bc470a7ce0d9abf2bff3538df0ebc00c52656bbec05eec11bf4ffa81e2d10",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/res/values-es/strings.xml",
-      "bytes": 8457,
-      "sha256": "663ca55a84cb9cf7dd579325c6ee69830911ab8287469e9f9a329f5c2073360c",
+      "bytes": 8756,
+      "sha256": "cadd8e725e9838e6a01c9d652e3a7f20ad846aff3619964d55d7af4e0feffc22",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/res/values-fr/strings.xml",
-      "bytes": 8704,
-      "sha256": "c6b9f4814a7af8b811cce4f67cd3856d9104e45cc59d09032721d0c73dc540ab",
+      "bytes": 9022,
+      "sha256": "1d60c8e12afcbb1f544f5d48f2d82a13f26bae05250deda3765a9fb3b32871ff",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/res/values-ja/strings.xml",
-      "bytes": 8807,
-      "sha256": "6d9c2025d3494702ba043f30951345678350017a2855b36e9ab70e271eac3a35",
+      "bytes": 9192,
+      "sha256": "f4fc73281a1f5a11742d5d691f40ee6ac2cb04dcc0ef223a58ca4f29b9dadb72",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/res/values-ko/strings.xml",
-      "bytes": 8135,
-      "sha256": "64cc8ec259e1c103624b7150379b32d38d54e276f86c9f272a62a6280042c774",
+      "bytes": 8453,
+      "sha256": "2a28413c7542db607ed89fe045990655540c5d6c03ad519683c7fdf4174ba9f3",
       "mode": "100644"
     },
     {
@@ -4269,8 +4275,8 @@
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/res/values-nb-rNO/strings.xml",
-      "bytes": 8103,
-      "sha256": "e2d4ba14d5a3cbdcd47df0dede1b553e4b2cfef13af86527db5985e8a1a9eb41",
+      "bytes": 8395,
+      "sha256": "12679f88cee583b4434e9f9869309bb09c215d24bb34098006ff4cc0c4d650ab",
       "mode": "100644"
     },
     {
@@ -4293,26 +4299,26 @@
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/res/values-nl/strings.xml",
-      "bytes": 8154,
-      "sha256": "a4019014478bdfaa21629a14f43454cdc882cbdfe2f5e6a2ae4cf949bfe2f370",
+      "bytes": 8460,
+      "sha256": "881faae6ddd57cb8561f1416a0edc35f25bf6ae5c76a438b2f3cb69254816814",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/res/values-pt-rBR/strings.xml",
-      "bytes": 8349,
-      "sha256": "a544108b0172471d1ece39aeb9fdc032f05cb2fe02f2f4e736bf3c3807910762",
+      "bytes": 8647,
+      "sha256": "b6d2cefca1503f99301d48c6730eeef0de47d23dc8a8664a9c1f6e59695fffe9",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/res/values-sv/strings.xml",
-      "bytes": 16117,
-      "sha256": "de90c0794f63666d5a27ec92051b805aab564eea7d33d40bfe88c2dee369011e",
+      "bytes": 16407,
+      "sha256": "9d435eb63440f8940a23923a009198d962d78d9569ec4a5c2262e15afa06da81",
       "mode": "100644"
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/res/values-zh/strings.xml",
-      "bytes": 7671,
-      "sha256": "9d0b5f7fd2abd9cb08376526fd95cae31714700bfbf3d8f1a6955302b6f4c7c2",
+      "bytes": 7971,
+      "sha256": "a00f42897ef4e457d9d701f11e28015514283288248b9506295d015ffcab09ca",
       "mode": "100644"
     },
     {
@@ -4377,8 +4383,8 @@
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/res/values/strings.xml",
-      "bytes": 20784,
-      "sha256": "4a8f6293e9bd5bb0ba10a07cecb3358a99de8699aed6915236bb362f142fe75d",
+      "bytes": 21060,
+      "sha256": "654a1b641333005a6cd4eabc043fecf8a23286c5cd583e04c54bc14040478e89",
       "mode": "100644"
     },
     {
@@ -4473,8 +4479,8 @@
     },
     {
       "path": "client/Android/Studio/freeRDPCore/src/main/res/xml/settings_app_ui.xml",
-      "bytes": 2987,
-      "sha256": "b65c74508438a40ebd13745eac987be83148abc63ddf184afa17ab430d244748",
+      "bytes": 3237,
+      "sha256": "90c4f089e5deb9d370e3a44baa56209116ef1fb0a153a7578ec9076972890d50",
       "mode": "100644"
     },
     {
@@ -4490,9 +4496,15 @@
       "mode": "100644"
     },
     {
+      "path": "client/Android/Studio/freeRDPCore/src/test/java/com/freerdp/freerdpcore/presentation/SessionKeyboardControllerTest.java",
+      "bytes": 2486,
+      "sha256": "e46a70d0ada315971a0a7282db74e0aa187126e75830c38d0344b527e67a6dd7",
+      "mode": "100644"
+    },
+    {
       "path": "client/Android/Studio/freeRDPCore/src/test/java/com/freerdp/freerdpcore/utils/KeyboardMapperTest.java",
-      "bytes": 13632,
-      "sha256": "ebc278e89796b743f3cc1eadd7b1424d785983f1bd6b21398f3bae093d9bba3e",
+      "bytes": 13676,
+      "sha256": "c4c727d55cd0d8ff9141fbb7dd20b238771fd14c1b0d13c0e7ada6177ba453ec",
       "mode": "100644"
     },
     {

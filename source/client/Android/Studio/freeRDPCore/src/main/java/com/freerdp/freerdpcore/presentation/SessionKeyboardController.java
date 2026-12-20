@@ -15,12 +15,14 @@ final class SessionKeyboardController
 	interface Owner
 	{
 		void onKeyboardActiveChanged(boolean active);
+		void setSystemShortcutCapture(boolean enabled);
 		void detachKeyboardSession(boolean sendKeyUps);
 	}
 
 	private final Owner owner;
 	private boolean resumed;
 	private boolean focused;
+	private boolean transportReady;
 	private boolean destroyed;
 
 	SessionKeyboardController(Owner owner)
@@ -47,8 +49,18 @@ final class SessionKeyboardController
 		refresh();
 	}
 
+	void onTransportReady()
+	{
+		transportReady = true;
+		// Connection callbacks must not re-elect a session that another window
+		// already retired while its focus-loss callback is still pending.
+		owner.setSystemShortcutCapture(isKeyboardActive());
+	}
+
 	void onTransportClosed()
 	{
+		transportReady = false;
+		owner.setSystemShortcutCapture(false);
 		// The transport has already stopped. Only discard local state; never replay old
 		// releases after another native instance is attached.
 		owner.detachKeyboardSession(false);
@@ -63,6 +75,13 @@ final class SessionKeyboardController
 
 	void refresh()
 	{
-		owner.onKeyboardActiveChanged(resumed && focused && !destroyed);
+		boolean active = isKeyboardActive();
+		owner.onKeyboardActiveChanged(active);
+		owner.setSystemShortcutCapture(active && transportReady);
+	}
+
+	private boolean isKeyboardActive()
+	{
+		return resumed && focused && !destroyed;
 	}
 }

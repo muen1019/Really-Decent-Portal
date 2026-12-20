@@ -52,6 +52,11 @@
     <CheckBoxPreference
         android:key="@string/preference_key_ui_use_back_as_altf4"
         android:title="@string/settings_ui_use_back_as_altf4" />
+    <CheckBoxPreference
+        android:defaultValue="true"
+        android:key="ui.system_shortcut_capture"
+        android:title="@string/pref_title_system_shortcut_capture"
+        android:summary="@string/pref_summary_system_shortcut_capture" />
     <Preference
         android:title="@string/pref_title_keyboard_accessibility"
         android:summary="@string/pref_summary_keyboard_accessibility">

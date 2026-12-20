@@ -144,4 +144,6 @@
     <string name="dlg_msg_clear_cert_cache">你确定想删除所有你的缓存的证书吗？</string>
     <string name="debug_level">调试级别</string>
     <string name="settings_debug">调试设置</string>
+    <string name="pref_title_system_shortcut_capture">原生系统快捷键捕获（DeX / Android）</string>
+    <string name="pref_summary_system_shortcut_capture">在兼容设备上，将支持的系统快捷键（如 Alt+Tab、Windows 键）发送到当前获得焦点的远程桌面。</string>
 </resources>

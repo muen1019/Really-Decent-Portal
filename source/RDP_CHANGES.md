@@ -40,6 +40,16 @@ this naming source layer has not yet produced or validated a new APK. This sourc
 by the preparation tool. Public source URL/archive identity must be finalized
 before the corresponding release can be distributed.
 
+## Android 0.1.11
+
+The focused remote-session window requests native keyboard shortcut capture
+using the standard Android API on supported releases and Samsung
+SemWindowManager on older DeX versions. The request is released on focus
+loss, backgrounding, or disconnection. An application setting controls native
+shortcut capture, while the accessibility keyboard shortcut service remains
+available. The Android debug package uses a stable application identity to
+retain existing test connections during in-place upgrades.
+
 ## Android 0.1.10
 
 The screen trackpad uses lower gain for slow pointer movement and smoothly

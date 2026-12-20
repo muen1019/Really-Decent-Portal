@@ -29,7 +29,9 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.txt'
         }
         debug {
-            applicationIdSuffix '.debug'
+            // Keep the installed development client's identity between builds so
+            // an in-place update retains its connections and Android Keystore.
+            applicationIdSuffix '.screenlab'
             versionNameSuffix '-debug'
             jniDebuggable true
         }

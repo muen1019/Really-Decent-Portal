@@ -32,6 +32,13 @@ public class ApplicationSettingsActivity
     extends AppCompatActivity implements PreferenceFragmentCompat.OnPreferenceStartFragmentCallback
 {
 	private static final String SCREEN_INPUT_MODE_KEY = "ui.screen_input_mode";
+	private static final String SYSTEM_SHORTCUT_CAPTURE_KEY = "ui.system_shortcut_capture";
+
+	public static boolean isSystemShortcutCaptureEnabled(Context context)
+	{
+		return PreferenceManager.getDefaultSharedPreferences(context).getBoolean(
+		    SYSTEM_SHORTCUT_CAPTURE_KEY, true);
+	}
 
 	public static boolean isTapDragEnabled(Context context)
 	{

@@ -47,10 +47,10 @@ public class KeyboardMapperTest
 	{
 		Context app = RuntimeEnvironment.getApplication();
 		Resources base = app.getResources();
-		// The host harness generates R.integer from the real values/integers.xml.
-		// Only resources are supplied here; KeyEvent and InputDevice run in Robolectric.
+		// The standalone host harness uses values from integers.xml as its R.integer
+		// IDs. The Android Gradle build uses actual resource IDs and packaged values.
 		Resources integers = new Resources(base.getAssets(), base.getDisplayMetrics(), base.getConfiguration()) {
-			@Override public int getInteger(int id) { return id; }
+			@Override public int getInteger(int id) { return id >= 0 && id < 256 ? id : base.getInteger(id); }
 		};
 		Context context = new ContextWrapper(app) {
 			@Override public Resources getResources() { return integers; }

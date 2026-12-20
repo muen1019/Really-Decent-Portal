@@ -142,4 +142,6 @@
     <string name="settings_debug">Debug Settings</string>
     <string name="settings_cat_client">Cliënt</string>
     <string name="preference_title_client_name">Cliëntnaam</string>
+    <string name="pref_title_system_shortcut_capture">Systeemsneltoetsen vastleggen (DeX / Android)</string>
+    <string name="pref_summary_system_shortcut_capture">Stuurt ondersteunde systeemsneltoetsen, zoals Alt+Tab en de Windows-toets, naar de actieve externe sessie op compatibele apparaten.</string>
 </resources>
